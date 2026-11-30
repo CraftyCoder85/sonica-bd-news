@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-29T14:49:34.038Z",
+ "updatedAt": "2026-11-30T17:55:31.891Z",
  "companies": {
   "HSBC Holdings": [
    {
@@ -20,13 +20,6 @@
     "d": "2026-11-03"
    }
   ],
-  "Tesco": [
-   {
-    "h": "Tesco to sell European units for £1.5bn in retreat from overseas empire-building",
-    "u": "https://www.ft.com/content/3effe28d-9055-40c2-8899-e6e78bcab7c3?syn-25a6b1a6=1",
-    "d": "2026-10-30"
-   }
-  ],
   "BT Group": [
    {
     "h": "BT cools on Starlink satellite tie-up after Musk Ukraine controversy",
@@ -37,11 +30,6 @@
     "h": "BT shares rally as investors sense ‘show me the money’ moment",
     "u": "https://www.ft.com/content/c5706c21-47a7-4ef9-bc6d-fcbee741acda",
     "d": "2026-11-05"
-   },
-   {
-    "h": "Virgin Media O2 nears deal to use BT’s broadband network",
-    "u": "https://www.ft.com/content/8e2179c6-d27f-4b34-aa3a-693a20ddded5?syn-25a6b1a6=1",
-    "d": "2026-10-30"
    }
   ],
   "BP": [
@@ -54,18 +42,6 @@
     "h": "How BP and Shell fell out of love with the forecourt",
     "u": "https://www.ft.com/content/a4340e1e-a849-4e42-938e-dec328fa13d0?syn-25a6b1a6=1",
     "d": "2026-11-09"
-   },
-   {
-    "h": "BP’s profits surge to record on high fuel prices",
-    "u": "https://www.ft.com/content/979e4cd0-1683-4a9f-a528-bb03c1b4ad45?syn-25a6b1a6=1",
-    "d": "2026-10-30"
-   }
-  ],
-  "LSEG": [
-   {
-    "h": "Stockpickers: London Stock Exchange, Ultimate Products, Revolution Beauty",
-    "u": "https://www.ft.com/content/9ecae3cf-e434-447d-b177-ecf368a2c3cb",
-    "d": "2026-10-30"
    }
   ],
   "Rio Tinto": [
@@ -80,13 +56,6 @@
     "h": "Glencore plans CEO pay overhaul to speed up windfall after any takeover",
     "u": "https://www.ft.com/content/545be7ea-4506-49d6-bf82-59d273e1ef04?syn-25a6b1a6=1",
     "d": "2026-11-02"
-   }
-  ],
-  "NatWest Group": [
-   {
-    "h": "NatWest posts weakest profit growth among big UK banks",
-    "u": "https://www.ft.com/content/120e7ad5-53e9-45ca-b953-6cbd264622fd?syn-25a6b1a6=1",
-    "d": "2026-10-30"
    }
   ],
   "IAG": [
