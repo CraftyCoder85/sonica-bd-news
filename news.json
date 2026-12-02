@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30T17:55:31.891Z",
+ "updatedAt": "2026-12-02T00:48:28.853Z",
  "companies": {
   "HSBC Holdings": [
    {
@@ -45,6 +45,11 @@
    }
   ],
   "Rio Tinto": [
+   {
+    "h": "Inside Rio Tinto’s big bet on lithium",
+    "u": "https://www.ft.com/content/ae41d056-add8-45ac-a164-3a07e828d7eb?syn-25a6b1a6=1",
+    "d": "2026-12-01"
+   },
    {
     "h": "Rio Tinto creates ‘kill zone’ to halt cane toad invasion",
     "u": "https://www.ft.com/content/f43d4e2a-7f11-4d28-a069-d4774bfbd229?syn-25a6b1a6=1",
@@ -127,6 +132,13 @@
     "h": "M&G boss calls for stamp duty cut to halt London companies’ flight to New York",
     "u": "https://www.ft.com/content/d6f458a2-41d2-4363-8561-c554c09a5745?syn-25a6b1a6=1",
     "d": "2026-11-25"
+   }
+  ],
+  "Lloyds Banking Group": [
+   {
+    "h": "Banks must speed up efforts to protect encryption against quantum threat, says Lloyds boss",
+    "u": "https://www.ft.com/content/7cc65862-fb6b-4a59-9339-d8f97303ce74?syn-25a6b1a6=1",
+    "d": "2026-12-01"
    }
   ]
  }
