@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-03T05:57:57.356Z",
+ "updatedAt": "2026-12-04T06:38:36.954Z",
  "companies": {
   "HSBC Holdings": [
    {
@@ -13,11 +13,6 @@
     "h": "How BP and Shell fell out of love with the forecourt",
     "u": "https://www.ft.com/content/a4340e1e-a849-4e42-938e-dec328fa13d0?syn-25a6b1a6=1",
     "d": "2026-11-09"
-   },
-   {
-    "h": "Shell to sell Australian gas stake to Abu Dhabi’s XRG for $1.45bn",
-    "u": "https://www.ft.com/content/28649f64-1c4e-4163-ba2b-8d28c6e37616?syn-25a6b1a6=1",
-    "d": "2026-11-03"
    }
   ],
   "BT Group": [
@@ -34,6 +29,11 @@
   ],
   "BP": [
    {
+    "h": "BP earmarks $6bn for outstanding Deepwater Horizon claims",
+    "u": "https://www.ft.com/content/6d63978d-d57e-4a5b-b154-3ffd97f4dc40?syn-25a6b1a6=1",
+    "d": "2026-12-03"
+   },
+   {
     "h": "Ousted BP chair Albert Manifold to join Aggreko board after IPO",
     "u": "https://www.ft.com/content/99b832dc-dd09-4eac-8121-dacc246a306e?syn-25a6b1a6=1",
     "d": "2026-11-24"
@@ -49,11 +49,6 @@
     "h": "Inside Rio Tinto’s big bet on lithium",
     "u": "https://www.ft.com/content/ae41d056-add8-45ac-a164-3a07e828d7eb?syn-25a6b1a6=1",
     "d": "2026-12-01"
-   },
-   {
-    "h": "Rio Tinto creates ‘kill zone’ to halt cane toad invasion",
-    "u": "https://www.ft.com/content/f43d4e2a-7f11-4d28-a069-d4774bfbd229?syn-25a6b1a6=1",
-    "d": "2026-11-03"
    }
   ],
   "IAG": [
