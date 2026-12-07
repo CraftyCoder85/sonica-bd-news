@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T14:57:05.950Z",
+ "updatedAt": "2026-12-07T17:59:25.378Z",
  "companies": {
   "HSBC Holdings": [
    {
@@ -41,23 +41,14 @@
   ],
   "Rio Tinto": [
    {
+    "h": "Glencore boss: case for Rio Tinto mega-merger ‘hasn’t changed’",
+    "u": "https://www.ft.com/content/3fc10956-d09c-4292-a029-633850b6dcad?syn-25a6b1a6=1",
+    "d": "2026-12-07"
+   },
+   {
     "h": "Inside Rio Tinto’s big bet on lithium",
     "u": "https://www.ft.com/content/ae41d056-add8-45ac-a164-3a07e828d7eb?syn-25a6b1a6=1",
     "d": "2026-12-01"
-   }
-  ],
-  "IAG": [
-   {
-    "h": "British Airways owner warns of higher fares next year as fuel costs rise",
-    "u": "https://www.ft.com/content/f48913d1-2cfe-42ef-8c67-17ed95e12bdd?syn-25a6b1a6=1",
-    "d": "2026-11-06"
-   }
-  ],
-  "Associated British Foods": [
-   {
-    "h": "Stockpickers: Focusrite, RS Group, Associated British Foods",
-    "u": "https://www.ft.com/content/dfd9316e-7a19-445a-a781-80197a05d3f3",
-    "d": "2026-11-06"
    }
   ],
   "Vodafone": [
@@ -122,6 +113,20 @@
     "h": "Banks must speed up efforts to protect encryption against quantum threat, says Lloyds boss",
     "u": "https://www.ft.com/content/7cc65862-fb6b-4a59-9339-d8f97303ce74?syn-25a6b1a6=1",
     "d": "2026-12-01"
+   }
+  ],
+  "Glencore": [
+   {
+    "h": "Glencore boss: case for Rio Tinto mega-merger ‘hasn’t changed’",
+    "u": "https://www.ft.com/content/3fc10956-d09c-4292-a029-633850b6dcad?syn-25a6b1a6=1",
+    "d": "2026-12-07"
+   }
+  ],
+  "Next": [
+   {
+    "h": "Next ECB president vows to ‘act decisively’ in event of bond market turmoil",
+    "u": "https://www.ft.com/content/589c8baf-7859-42d5-bc22-a96b5ee6a461?syn-25a6b1a6=1",
+    "d": "2026-12-07"
    }
   ]
  }
