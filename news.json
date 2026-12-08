@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T17:59:25.378Z",
+ "updatedAt": "2026-12-08T17:29:28.071Z",
  "companies": {
   "HSBC Holdings": [
    {
@@ -60,6 +60,11 @@
   ],
   "Marks & Spencer": [
    {
+    "h": "M&S to boost non-executive pay to help directors buy more shares",
+    "u": "https://www.ft.com/content/9076931b-263b-48d6-9778-e56b5c2f59a9?syn-25a6b1a6=1",
+    "d": "2026-12-08"
+   },
+   {
     "h": "Directors’ Deals: M&S chief offloads shares after they hit multiyear peak",
     "u": "https://www.ft.com/content/ca9f958e-40a4-4fc4-b300-866343f9228f",
     "d": "2026-11-27"
@@ -116,6 +121,11 @@
    }
   ],
   "Glencore": [
+   {
+    "h": "US in talks with Glencore and First Quantum to build copper smelter",
+    "u": "https://www.ft.com/content/680e627d-7e14-4960-bbdc-e72efbb04d8b?syn-25a6b1a6=1",
+    "d": "2026-12-08"
+   },
    {
     "h": "Glencore boss: case for Rio Tinto mega-merger ‘hasn’t changed’",
     "u": "https://www.ft.com/content/3fc10956-d09c-4292-a029-633850b6dcad?syn-25a6b1a6=1",
