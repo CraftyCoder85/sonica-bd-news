@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-12T21:21:41.934Z",
+ "updatedAt": "2026-12-13T20:40:48.350Z",
  "companies": {
   "HSBC Holdings": [
    {
@@ -130,6 +130,13 @@
     "h": "NatWest to shift £8.5bn in pensions obligations to Rothesay in record deal",
     "u": "https://www.ft.com/content/73f28b39-371b-4927-a5fb-f5b454c79864?syn-25a6b1a6=1",
     "d": "2026-12-09"
+   }
+  ],
+  "AstraZeneca": [
+   {
+    "h": "AstraZeneca nears $10bn deal to buy rare disease biotech Rhythm",
+    "u": "https://www.ft.com/content/fdf87dbc-c95a-4c37-a0b9-af5aee9ec22d?syn-25a6b1a6=1",
+    "d": "2026-12-13"
    }
   ]
  }
