@@ -1,7 +1,17 @@
 {
- "updatedAt": "2026-12-17T12:09:31.115Z",
+ "updatedAt": "2026-12-18T11:49:10.736Z",
  "companies": {
   "BP": [
+   {
+    "h": "Are you buying BP?",
+    "u": "https://www.ft.com/content/b539c89b-9e9b-4b89-939e-48960d7ccfaf?syn-25a6b1a6=1",
+    "d": "2026-12-18"
+   },
+   {
+    "h": "‘Behaviour has to change’: Meg O’Neill’s culture shift inside BP",
+    "u": "https://www.ft.com/content/df921643-402d-4125-86b3-964076b949f1?syn-25a6b1a6=1",
+    "d": "2026-12-18"
+   },
    {
     "h": "BP just made itself a more attractive takeover target",
     "u": "https://www.ft.com/content/582fcaaa-c875-46a4-bd55-05f9d0c257d3?syn-25a6b1a6=1",
@@ -21,11 +31,6 @@
     "h": "BP earmarks $6bn for outstanding Deepwater Horizon claims",
     "u": "https://www.ft.com/content/6d63978d-d57e-4a5b-b154-3ffd97f4dc40?syn-25a6b1a6=1",
     "d": "2026-12-03"
-   },
-   {
-    "h": "Ousted BP chair Albert Manifold to join Aggreko board after IPO",
-    "u": "https://www.ft.com/content/99b832dc-dd09-4eac-8121-dacc246a306e?syn-25a6b1a6=1",
-    "d": "2026-11-24"
    }
   ],
   "Rio Tinto": [
@@ -87,11 +92,6 @@
     "h": "Altria explores takeover bid for Imperial Brands",
     "u": "https://www.ft.com/content/696e99b0-f6d1-4a1a-95b0-f68de88520d9?syn-25a6b1a6=1",
     "d": "2026-11-26"
-   },
-   {
-    "h": "Imperial Brands to axe up to 4,600 jobs",
-    "u": "https://www.ft.com/content/08571146-1ade-440e-b3f8-c2c4c1a6b6e5?syn-25a6b1a6=1",
-    "d": "2026-11-17"
    }
   ],
   "Compass Group": [
