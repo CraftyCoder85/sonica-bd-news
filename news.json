@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T11:26:01.096Z",
+ "updatedAt": "2026-12-21T13:54:29.319Z",
  "companies": {
   "BP": [
    {
@@ -73,6 +73,11 @@
    }
   ],
   "Imperial Brands": [
+   {
+    "h": "Imperial Brands receives new £29bn takeover offer",
+    "u": "https://www.ft.com/content/b9e19205-455f-46e2-9b2f-cba288cb5e85?syn-25a6b1a6=1",
+    "d": "2026-12-21"
+   },
    {
     "h": "Imperial Brands rejects £28.8bn bid from rivals",
     "u": "https://www.ft.com/content/37b6cf99-d475-418b-acdf-57400f3a30b0?syn-25a6b1a6=1",
@@ -170,6 +175,13 @@
     "h": "AstraZeneca nears $10bn deal to buy rare disease biotech Rhythm",
     "u": "https://www.ft.com/content/fdf87dbc-c95a-4c37-a0b9-af5aee9ec22d?syn-25a6b1a6=1",
     "d": "2026-12-13"
+   }
+  ],
+  "Anglo American": [
+   {
+    "h": "Anglo American shuts Chilean copper mine as pollution crisis deepens",
+    "u": "https://www.ft.com/content/621d9e30-1398-4878-bb28-896f7359279a?syn-25a6b1a6=1",
+    "d": "2026-12-21"
    }
   ]
  }
