@@ -1,7 +1,12 @@
 {
- "updatedAt": "2026-12-24T12:59:49.296Z",
+ "updatedAt": "2026-12-25T12:52:56.180Z",
  "companies": {
   "BP": [
+   {
+    "h": "Former BP boss lined up as chair of trading house Mercuria",
+    "u": "https://www.ft.com/content/8c38d7f5-a25e-48e8-bc9b-d7db1e73fbb1?syn-25a6b1a6=1",
+    "d": "2026-12-24"
+   },
    {
     "h": "Are you buying BP?",
     "u": "https://www.ft.com/content/b539c89b-9e9b-4b89-939e-48960d7ccfaf?syn-25a6b1a6=1",
@@ -26,11 +31,6 @@
     "h": "BP brings down curtain on six decades in North Sea with $3.6bn asset sale",
     "u": "https://www.ft.com/content/92d091a1-c303-4506-a122-774a6aeb3b4c?syn-25a6b1a6=1",
     "d": "2026-12-14"
-   },
-   {
-    "h": "BP earmarks $6bn for outstanding Deepwater Horizon claims",
-    "u": "https://www.ft.com/content/6d63978d-d57e-4a5b-b154-3ffd97f4dc40?syn-25a6b1a6=1",
-    "d": "2026-12-03"
    }
   ],
   "Rio Tinto": [
@@ -102,18 +102,6 @@
     "h": "Imperial Brands receives new £28.5bn takeover offer",
     "u": "https://www.ft.com/content/2e267d3d-3db7-41cc-80b6-24e12e50a836?syn-25a6b1a6=1",
     "d": "2026-12-16"
-   }
-  ],
-  "Compass Group": [
-   {
-    "h": "Compass reignites City exodus fears",
-    "u": "https://www.ft.com/content/eb2618d4-46db-4d1b-bdc8-62c69c07cb16?syn-25a6b1a6=1",
-    "d": "2026-11-24"
-   },
-   {
-    "h": "Compass exit should spur London to beef up its bench",
-    "u": "https://www.ft.com/content/d23b5a83-0ada-4d94-adb1-de826a896174?syn-25a6b1a6=1",
-    "d": "2026-11-24"
    }
   ],
   "Unilever": [
