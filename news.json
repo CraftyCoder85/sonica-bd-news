@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T12:25:20.649Z",
+ "updatedAt": "2026-12-28T15:14:21.073Z",
  "companies": {
   "BP": [
    {
@@ -65,11 +65,6 @@
     "h": "M&S to boost non-executive pay to help directors buy more shares",
     "u": "https://www.ft.com/content/9076931b-263b-48d6-9778-e56b5c2f59a9?syn-25a6b1a6=1",
     "d": "2026-12-08"
-   },
-   {
-    "h": "Directors’ Deals: M&S chief offloads shares after they hit multiyear peak",
-    "u": "https://www.ft.com/content/ca9f958e-40a4-4fc4-b300-866343f9228f",
-    "d": "2026-11-27"
    }
   ],
   "Imperial Brands": [
@@ -161,6 +156,13 @@
     "h": "Anglo American shuts Chilean copper mine as pollution crisis deepens",
     "u": "https://www.ft.com/content/621d9e30-1398-4878-bb28-896f7359279a?syn-25a6b1a6=1",
     "d": "2026-12-21"
+   }
+  ],
+  "HSBC Holdings": [
+   {
+    "h": "HSBC cracks down on property loans in Hong Kong",
+    "u": "https://www.ft.com/content/4cc65452-7b63-4437-a2aa-cdaa52fc8145?syn-25a6b1a6=1",
+    "d": "2026-12-28"
    }
   ]
  }
