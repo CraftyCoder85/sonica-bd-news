@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T15:14:21.073Z",
+ "updatedAt": "2026-12-29T14:18:40.038Z",
  "companies": {
   "BP": [
    {
@@ -163,6 +163,13 @@
     "h": "HSBC cracks down on property loans in Hong Kong",
     "u": "https://www.ft.com/content/4cc65452-7b63-4437-a2aa-cdaa52fc8145?syn-25a6b1a6=1",
     "d": "2026-12-28"
+   }
+  ],
+  "Shell": [
+   {
+    "h": "Shell targeted in series of climate legal test cases",
+    "u": "https://www.ft.com/content/91002361-0c18-452a-bb6f-4acc71f083eb?syn-25a6b1a6=1",
+    "d": "2026-12-29"
    }
   ]
  }
